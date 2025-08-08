@@ -18,7 +18,7 @@ A previsão de geração de energia fotovoltaica é um campo promissor que combi
 
 ### Preparando ambiente venv
 
-Primeiro a ser criado foi o ambiente virtual venv, isolando de todo resto do sistema ao final da conclusão do projeto não havendo necessite se exclui liberando espaço.
+Primeiro a ser criado foi o ambiente virtual venv, isolando de todo resto do sistema.
 
 ` python -m venv /coloque/aqui/o/caminho/do/arquivo `
 
